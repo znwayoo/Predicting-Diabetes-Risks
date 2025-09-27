@@ -1,0 +1,8 @@
+#data folder is ignored because of sized, can be created from notebook 1 & 2
+data/*
+#Ignore models due to size, not necessry while working locally, can be created from notebook 3
+models/*
+
+#doc/ should also be ignored before final deployment
+
+!.gitignore
